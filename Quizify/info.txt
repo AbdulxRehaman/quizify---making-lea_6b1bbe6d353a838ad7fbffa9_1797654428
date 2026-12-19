@@ -1,0 +1,16 @@
+Quizify is a full-stack MERN (MongoDB, Express.js, React, Node.js) web application for taking interactive online quizzes and tracking performance over time.
+Short description (for GitHub / resume / forms)
+> Quizify is a MERN-stack online quiz platform featuring user authentication, timed topic-based quizzes (such as MERN Stack Fundamentals), a personal dashboard, and performance history tracking.
+> 
+Detailed overview (for project report / README)
+Quizify is designed to help learners practice technical concepts through a clean, responsive browser-based interface. Users can sign in securely, browse available quizzes from the dashboard, complete timed multiple-choice assessments, and review their past scores and progress in the performance history view.
+Key features
+ * User authentication: Sign-in flow to keep each learner's activity and scores separate.
+ * Interactive timed quiz runner: Structured multiple-choice quizzes with live countdown timers and question navigation.
+ * Dashboard: Central hub to view quiz options and jump straight into practice sessions.
+ * Performance history: Tracks completed attempts and scores so users can monitor progress over time.
+Tech stack & links
+ * Stack: MongoDB, Express.js, React, Node.js (MERN)
+ * Repository: GitHub — AbdulxRehaman/quizify
+ * Team / Project ID: SWTID-2026-9760
+If you need this tailored specifically for a GitHub README, resume bullet points, or a 6-line project abstract, let me know which one.
